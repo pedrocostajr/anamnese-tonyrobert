@@ -1,23 +1,23 @@
 
 import React from 'react';
-import { 
-  CheckCircle2, 
-  XCircle, 
-  ArrowRight, 
-  FileText, 
-  Video, 
-  Bot, 
-  Users, 
-  ShieldCheck, 
+import {
+  CheckCircle2,
+  XCircle,
+  ArrowRight,
+  FileText,
+  Video,
+  Bot,
+  Users,
+  ShieldCheck,
   BookOpen,
   Sparkles,
   Quote
 } from 'lucide-react';
 
 // Reusable Components
-const Button: React.FC<{ 
-  children: React.ReactNode; 
-  className?: string; 
+const Button: React.FC<{
+  children: React.ReactNode;
+  className?: string;
   onClick?: () => void;
   href?: string;
   variant?: 'primary' | 'secondary';
@@ -27,7 +27,7 @@ const Button: React.FC<{
     primary: "bg-amber-600 hover:bg-amber-700 text-white",
     secondary: "bg-sky-700 hover:bg-sky-800 text-white"
   };
-  
+
   const combinedClasses = `${baseStyles} ${variants[variant]} ${className}`;
 
   if (href) {
@@ -45,9 +45,9 @@ const Button: React.FC<{
   );
 };
 
-const SectionHeading: React.FC<{ 
-  title: string; 
-  subtitle?: string; 
+const SectionHeading: React.FC<{
+  title: string;
+  subtitle?: string;
   light?: boolean;
 }> = ({ title, subtitle, light = false }) => (
   <div className="text-center mb-12">
@@ -81,7 +81,7 @@ const App: React.FC = () => {
             </div>
             <span className="font-bold text-slate-800 tracking-tight">Anamnese Cristã</span>
           </div>
-          <button 
+          <button
             onClick={handleScrollToOffer}
             className="text-sky-700 font-semibold hover:text-sky-800 transition-colors hidden sm:block"
           >
@@ -97,11 +97,11 @@ const App: React.FC = () => {
             Para Terapeutas, Psicólogos e Líderes
           </div>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif text-slate-900 leading-tight mb-8">
-            Domine seus atendimentos com a <br/>
-            <span className="text-sky-700 italic">Estrutura de Anamnese Cristã</span>
+            Receba o Modelo Pronto de <br />
+            <span className="text-sky-700 italic">Anamnese Cristã</span> em PDF + Word
           </h1>
           <p className="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-12 leading-relaxed">
-            Descubra uma ferramenta completa e adaptada para quem deseja conduzir sessões de forma profunda, ética e totalmente alinhada à fé.
+            Com Perguntas Estratégicas e Prompts de IA para Conduzir Sessões do Início ao Fim. Elimine a insegurança nos atendimentos e tenha em mãos um roteiro validado.2
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Button href={CHECKOUT_URL}>
@@ -109,12 +109,12 @@ const App: React.FC = () => {
               <ArrowRight className="w-5 h-5" />
             </Button>
           </div>
-          
+
           <div className="mt-16 relative">
             <div className="absolute inset-0 bg-sky-600/10 blur-3xl rounded-full -z-10 transform -translate-y-12"></div>
-            <img 
-              src="https://tonyrobert.com.br/wp-content/uploads/2026/02/unnamed-1.jpg" 
-              alt="Estrutura de Anamnese Cristã" 
+            <img
+              src="https://tonyrobert.com.br/wp-content/uploads/2026/02/unnamed-1.jpg"
+              alt="Estrutura de Anamnese Cristã"
               className="rounded-2xl shadow-2xl border-4 border-white mx-auto w-full max-w-4xl object-cover"
             />
           </div>
@@ -124,19 +124,19 @@ const App: React.FC = () => {
       {/* Pain Points Section */}
       <section className="py-20 px-4 bg-white">
         <div className="container mx-auto max-w-5xl">
-          <SectionHeading 
-            title="Você se sente travado na hora de atender?"
-            subtitle="Muitos profissionais enfrentam os mesmos desafios que comprometem a evolução do paciente."
+          <SectionHeading
+            title="Já sentiu que poderia ter entregado mais na sessão?"
+            subtitle="A falta de uma estrutura clara gera insegurança e compromete o resultado do atendimento."
           />
-          
+
           <div className="grid md:grid-cols-2 gap-8">
             {[
-              "Não sabe como conduzir com estrutura uma sessão de atendimento.",
-              "Perde tempo até obter todas as informações necessárias.",
-              "Falha em tratar as pessoas considerando sua singularidade.",
-              "Não consegue analisar e extrair pontos cegos do paciente.",
-              "Sente que o resultado do paciente está sendo comprometido.",
-              "Falta de profundidade na análise introdutória."
+              "Já travou durante um atendimento por não saber a pergunta certa?",
+              "Já perdeu tempo tentando organizar as informações do paciente?",
+              "Sente que seus atendimentos poderiam ser mais profundos?",
+              "Fica inseguro se está abordando tudo o que é necessário?",
+              "Tem dificuldade em unir a técnica com a visão cristã?",
+              "Sente que improvisa demais e falta profissionalismo?"
             ].map((pain, index) => (
               <div key={index} className="flex items-start gap-4 p-6 bg-slate-50 rounded-xl hover:shadow-md transition-shadow group">
                 <XCircle className="w-6 h-6 text-red-500 shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
@@ -151,33 +151,33 @@ const App: React.FC = () => {
       <section className="py-24 px-4 bg-sky-900 text-white overflow-hidden relative">
         <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-96 h-96 bg-sky-500/20 rounded-full blur-3xl"></div>
         <div className="container mx-auto max-w-6xl">
-          <SectionHeading 
+          <SectionHeading
             title="O que você vai conquistar?"
-            subtitle="Ferramentas práticas para elevar o nível da sua prática profissional hoje mesmo."
+            subtitle="Transforme sua prática com ferramentas que trazem segurança e resultado."
             light
           />
-          
+
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:border-white/30 transition-all">
               <div className="bg-sky-500 w-12 h-12 rounded-xl flex items-center justify-center mb-6 shadow-lg">
                 <CheckCircle2 className="w-6 h-6 text-white" />
               </div>
-              <h3 className="text-xl font-bold mb-4">Clareza de Processos</h3>
-              <p className="text-sky-100">Uma estrutura lógica que guia você do primeiro minuto até o fechamento da sessão.</p>
+              <h3 className="text-xl font-bold mb-4">Roteiro Estruturado</h3>
+              <p className="text-sky-100">Conduza a sessão do início ao fechamento com segurança, sabendo exatamente o que perguntar.</p>
             </div>
             <div className="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:border-white/30 transition-all">
               <div className="bg-sky-500 w-12 h-12 rounded-xl flex items-center justify-center mb-6 shadow-lg">
                 <Bot className="w-6 h-6 text-white" />
               </div>
-              <h3 className="text-xl font-bold mb-4">Suporte de IA</h3>
-              <p className="text-sky-100">Inovação terapêutica com prompts exclusivos para análise profunda de pontos cegos.</p>
+              <h3 className="text-xl font-bold mb-4">Profundidade com IA</h3>
+              <p className="text-sky-100">Prompts prontos para usar na IA e descobrir pontos cegos nas respostas do paciente.</p>
             </div>
             <div className="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:border-white/30 transition-all">
               <div className="bg-sky-500 w-12 h-12 rounded-xl flex items-center justify-center mb-6 shadow-lg">
                 <ShieldCheck className="w-6 h-6 text-white" />
               </div>
-              <h3 className="text-xl font-bold mb-4">Assertividade Ética</h3>
-              <p className="text-sky-100">Conecte a técnica com a visão de Cristo de forma ética e profissional.</p>
+              <h3 className="text-xl font-bold mb-4">Segurança Profissional</h3>
+              <p className="text-sky-100">Uma ferramenta que organiza seu raciocínio clínico e te dá autoridade desde o primeiro atendimento.</p>
             </div>
           </div>
         </div>
@@ -189,9 +189,9 @@ const App: React.FC = () => {
           <div className="flex flex-col md:flex-row items-center gap-12">
             <div className="md:w-1/2 relative">
               <div className="absolute -inset-4 bg-sky-100 rounded-full blur-2xl opacity-70 -z-10"></div>
-              <img 
-                src="https://www.terapiacristatms.com.br/assets/tony-robert-CrFkOKSK.png" 
-                alt="Tony Robert" 
+              <img
+                src="https://www.terapiacristatms.com.br/assets/tony-robert-CrFkOKSK.png"
+                alt="Tony Robert"
                 className="w-full max-w-md mx-auto drop-shadow-2xl"
               />
             </div>
@@ -223,52 +223,59 @@ const App: React.FC = () => {
       {/* Product Content (What you get) */}
       <section className="py-24 px-4 bg-slate-50">
         <div className="container mx-auto max-w-5xl">
-          <SectionHeading 
+          <SectionHeading
             title="Tudo o que você recebe hoje"
             subtitle="Por apenas R$17, você terá acesso imediato a um kit completo de ferramentas."
           />
-          
+
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-5">
               <div className="bg-sky-100 p-3 rounded-xl"><FileText className="text-sky-700" /></div>
               <div>
-                <h4 className="font-bold">PDF da Ferramenta</h4>
-                <p className="text-sm text-slate-500">Pronta para uso, adaptável para questionário online.</p>
+                <h4 className="font-bold">PDF da Ficha Anamnese</h4>
+                <p className="text-sm text-slate-500">Pronta para imprimir e usar imediatamente.</p>
               </div>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-5">
-              <div className="bg-sky-100 p-3 rounded-xl"><Video className="text-sky-700" /></div>
+              <div className="bg-sky-100 p-3 rounded-xl"><FileText className="text-sky-700" /></div>
               <div>
-                <h4 className="font-bold">Aula de Boas-vindas</h4>
-                <p className="text-sm text-slate-500">Instruções iniciais para começar com o pé direito.</p>
+                <h4 className="font-bold">Arquivo Word Editável</h4>
+                <p className="text-sm text-slate-500">Personalize com sua logo e ajuste como precisar.</p>
               </div>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-5">
               <div className="bg-sky-100 p-3 rounded-xl"><Bot className="text-sky-700" /></div>
               <div>
-                <h4 className="font-bold">Arquivo Word + Prompts IA</h4>
-                <p className="text-sm text-slate-500">Comandos estratégicos para extrair detalhes valiosos.</p>
+                <h4 className="font-bold">Prompts de IA Estratégicos</h4>
+                <p className="text-sm text-slate-500">Comandos para análise profunda de casos clínicos.</p>
+              </div>
+            </div>
+            <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-5">
+              <div className="bg-sky-100 p-3 rounded-xl"><Video className="text-sky-700" /></div>
+              <div>
+                <h4 className="font-bold">Aula de Aplicação Prática</h4>
+                <p className="text-sm text-slate-500">Passo a passo de como usar a ferramenta na prática.</p>
               </div>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-5">
               <div className="bg-sky-100 p-3 rounded-xl"><Users className="text-sky-700" /></div>
               <div>
-                <h4 className="font-bold">Aula Exclusiva</h4>
-                <p className="text-sm text-slate-500">Dicas de aplicação prática e potencialização de resultados.</p>
+                <h4 className="font-bold">Aula de Aprofundamento</h4>
+                <p className="text-sm text-slate-500">Técnicas para extrair o máximo das respostas.</p>
               </div>
             </div>
             <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-5">
               <div className="bg-sky-100 p-3 rounded-xl"><BookOpen className="text-sky-700" /></div>
               <div>
-                <h4 className="font-bold">Aula Bônus TCC</h4>
-                <p className="text-sm text-slate-500">Conexão entre a anamnese e a Terapia Cognitiva Comportamental.</p>
+                <h4 className="font-bold">Aula Bônus Integração TCC</h4>
+                <p className="text-sm text-slate-500">Como unir a anamnese com a Terapia Cognitiva.</p>
               </div>
             </div>
-            <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-5">
+            <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex items-center gap-5 md:col-span-2 lg:col-span-1">
               <div className="bg-sky-100 p-3 rounded-xl"><FileText className="text-sky-700" /></div>
               <div>
-                <h4 className="font-bold">PDF Complementar Bônus</h4>
-                <p className="text-sm text-slate-500">Guia de consulta rápida para facilitar seus estudos.</p>
+                <h4 className="font-bold">PDF Guia Rápido</h4>
+                <p className="text-sm text-slate-500">Material complementar para consulta ágil no dia a dia.</p>
               </div>
             </div>
           </div>
@@ -300,44 +307,45 @@ const App: React.FC = () => {
               OFERTA ÚNICA
             </div>
             <h2 className="text-2xl font-bold text-slate-800 mb-2">Seu acesso completo</h2>
-            <div className="text-slate-500 line-through text-lg">R$ 97,00</div>
+            <div className="text-slate-500 text-lg">Total estimado acima de <span className="line-through">R$ 200,00</span></div>
             <div className="flex justify-center items-baseline gap-1 my-6">
+              <span className="text-lg font-bold text-slate-600 mr-2">Hoje por apenas</span>
               <span className="text-2xl font-bold text-slate-900">R$</span>
               <span className="text-7xl font-extrabold text-sky-700 tracking-tighter">17</span>
               <span className="text-lg font-bold text-slate-400">,00</span>
             </div>
-            
+
             <div className="space-y-4 mb-8 text-left max-w-xs mx-auto">
+              <div className="flex items-center gap-3 text-slate-700">
+                <CheckCircle2 className="w-5 h-5 text-green-500 shrink-0" />
+                <span>Tudo o que você precisa para começar</span>
+              </div>
               <div className="flex items-center gap-3 text-slate-700">
                 <CheckCircle2 className="w-5 h-5 text-green-500 shrink-0" />
                 <span>Acesso imediato e vitalício</span>
               </div>
               <div className="flex items-center gap-3 text-slate-700">
                 <CheckCircle2 className="w-5 h-5 text-green-500 shrink-0" />
-                <span>Todos os 6 itens inclusos</span>
-              </div>
-              <div className="flex items-center gap-3 text-slate-700">
-                <CheckCircle2 className="w-5 h-5 text-green-500 shrink-0" />
-                <span>Material em PDF e Word</span>
+                <span>Garantia de 7 Dias - Risco Zero</span>
               </div>
             </div>
 
             <Button href={CHECKOUT_URL} className="w-full mb-6 py-6 text-xl">
-              QUERO GARANTIR AGORA
+              Quero Garantir Minha Anamnese Cristã por R$17
             </Button>
-            
+
             <div className="flex flex-col items-center gap-4">
-              <img 
-                src="https://tonyrobert.com.br/wp-content/uploads/2026/02/pagamento-seguro.png" 
-                alt="Pagamento Seguro" 
+              <img
+                src="https://tonyrobert.com.br/wp-content/uploads/2026/02/pagamento-seguro.png"
+                alt="Pagamento Seguro"
                 className="h-12 object-contain"
               />
               <p className="text-xs text-slate-400 uppercase tracking-widest font-bold">Compra 100% Segura</p>
             </div>
           </div>
-          
+
           <p className="mt-8 text-slate-500 text-sm">
-            Não perca a chance de ter uma ferramenta profissional, prática e com visão cristã aplicada por um preço simbólico!
+            Pare de improvisar e comece a atender com estrutura e profundidade hoje mesmo.
           </p>
         </div>
       </section>
